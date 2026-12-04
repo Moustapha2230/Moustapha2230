@@ -40,8 +40,8 @@ I design and build complete software solutions, from requirements analysis to pr
 | [Campus Pro](https://www.campusproapp.com) | School management platform used by several schools in Nouakchott | Laravel, MySQL |
 | [UnivStage](https://github.com/Moustapha2230/univstage) | Internship management platform: companies, students, supervisors | Laravel, AdminLTE |
 | [Salati](https://github.com/Moustapha2230/salati) · [demo](https://moustapha2230.github.io/salati/) | Prayer times PWA: AlAdhan API, offline mode, Qibla, Tasbih | Angular 19, TypeScript |
-| [Maleck Parfums](https://maleckparfums.shop) | E-commerce store with orders and admin dashboard | Web, e-commerce |
-| [Sup'Management Mauritanie](https://supmanagement-mauritanie.com) | University website with online applications | Web, SEO |
+| [Maleck Parfums](https://github.com/Moustapha2230/maleck-parfums) · [live](https://maleckparfums.shop) | AR/FR e-commerce store, cash on delivery, admin dashboard | JavaScript, Supabase, Cloudflare |
+| [Sup'Management Mauritanie](https://github.com/Moustapha2230/supmanagement-mauritanie) · [live](https://supmanagement-mauritanie.com) | FR/AR university website, online applications, CMS | Laravel 13, Filament, Tailwind |
 | [Mini blog](https://github.com/Moustapha2230/mini-blog) | Animated responsive blog with an Express + MySQL API | JavaScript, Node.js |
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Moustapha2230&show_icons=true&hide_border=true)
